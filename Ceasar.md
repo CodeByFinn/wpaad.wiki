@@ -4,16 +4,25 @@
 
 ```python
 alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" 
+
 out = "".split() 
+
 message = input ("input message: ") 
+
 key = int (input ("input key: ")) 
+
 for i in range(len(message)) : 
+
     index = alphabet.index(message[i]) 
+
     index += key
+
     index %= 26 
+
     out.insert(i , alphabet[index] 
 
 output = "".join(out) 
+
 print(output) 
 ```
 
