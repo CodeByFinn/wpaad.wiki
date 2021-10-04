@@ -14,10 +14,8 @@ OUTPUT = "".join(OUT) <br>
 print(OUTPUT) <br>
 
 # Java
-##Java Code für Ceasar Implementierung
-
-´´´javascript
-
+## Caesar Cypher
+```javascript
 "use strict";
 
 let klartext = "HALLO, DAS IST EIN TEST";
@@ -48,3 +46,4 @@ function verschluesselnCaesar(klartext, schluessel, alphabet) {
 
   return output;
 }
+```
