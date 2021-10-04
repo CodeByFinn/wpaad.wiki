@@ -1,5 +1,4 @@
 
-***test
 # Python3 code für eine einfache Ceasar verschlüsselung
 ABC = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" <br>
 OUT = "".split() <br>
