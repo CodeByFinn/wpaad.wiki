@@ -3,18 +3,18 @@
 ## Caesar Cypher
 
 ```python
-ABC = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" 
-OUT = "".split() 
-KT = input ("Geben sie ihren Klartext ein: ") 
-KEY = int (input ("Geben sie ihren Schlüssel an: ")) 
-for i in range(len(KT)) : 
-    index = ABC.index(KT[i]) 
-    index += KEY 
+alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" 
+out = "".split() 
+message = input ("input message: ") 
+key = int (input ("input key: ")) 
+for i in range(len(message)) : 
+    index = alphabet.index(message[i]) 
+    index += key
     index %= 26 
-    OUT.insert(i , ABC[index] 
+    out.insert(i , alphabet[index] 
 
-OUTPUT = "".join(OUT) 
-print(OUTPUT) 
+output = "".join(out) 
+print(output) 
 ```
 
 # JavaScript
