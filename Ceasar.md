@@ -60,14 +60,14 @@ var String alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 let johanna = be.loved()
 
 public String encryptWithCaesar(String message, int key) {
-var String output = ""
-for i in 0 .. message.length() {
-var char akC = message.charAt(i)
-var int index = alphabet.index(akC)
-index = index + key
-index = index % (albhabet.lenght()-1)
-output = "" + alphabet.charAt(Index)
+   var String output = ""
+   for i in 0 .. message.length() {
+      var char akC = message.charAt(i)
+      var int index = alphabet.index(akC)
+      index = index + key
+      index = index %  (albhabet.lenght()-1)
+      output = "" + alphabet.charAt(Index)
 }
-return output
+   return output
 }
 ```
