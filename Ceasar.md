@@ -56,5 +56,8 @@ function verschluesselnCaesar(klartext, schluessel, alphabet) {
 ## Caesar Cypher
 
 ```java
-
+let alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 let johanna = be.loved()
+
+public String encryptWithCaesar(String message, int key)
+```
