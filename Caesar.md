@@ -1,6 +1,6 @@
-# Python
+# Caesar Cypher
 
-## Caesar Cypher
+## Python
 
 ```python
 alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" 
@@ -21,31 +21,30 @@ output = "".join(out)
 print(output) 
 ```
 
-# JavaScript
-## Caesar Cypher
+## JavaScript
 ```javascript
 "use strict";
 
-let klartext = "HALLO, DAS IST EIN TEST";
-let schluessel = 2;
+let msg = "HALLO, DAS IST EIN TEST";
+let key = 2;
 let alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
-let ergebnis = verschluesselnCaesar(klartext, schluessel, alphabet);
-console.log(ergebnis);
+let result = encrypt(msg, key, alphabet);
+console.log(result);
 
-function verschluesselnCaesar(klartext, schluessel, alphabet) {
+function encrypt(msg, key, alphabet) {
   let output = "";
 
-  for (let zeichen of klartext) {
+  for (let letter of msg) {
 
-    let index = alphabet.indexOf(zeichen);
+    let index = alphabet.indexOf(letter);
 
     if (index == -1) {
-      output += zeichen;
+      output += letter;
       continue;
     }
 
-    index += schluessel;
+    index += key;
     index %= alphabet.length;
 
     output += alphabet[index];
@@ -56,8 +55,7 @@ function verschluesselnCaesar(klartext, schluessel, alphabet) {
 }
 ```
 
-# Java 
-## Caesar Cypher
+## Java
 
 ```java
 var String alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
