@@ -63,7 +63,7 @@ public String encryptWithCaesar(String message, int key) {
 
    var String output = ""
 
-   for i in 0 .. message.length() {
+   for each (int i in 0 .. message.length()-1) {
 
       var char akC = message.charAt(i)
       var int index = alphabet.index(akC)
