@@ -69,7 +69,7 @@ public String encryptWithCaesar(String message, int key) {
       var int index = alphabet.index(akC)
 
       index = index + key
-      index = index %  (albhabet.lenght()-1)
+      index = index %  albhabet.lenght()
       output = output + alphabet.charAt(Index)
    }
    return output
