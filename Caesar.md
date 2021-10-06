@@ -25,6 +25,7 @@ print(output)
 
 let msg = "HALLO, DAS IST EIN TEST";
 let key = 2;
+let johanna = be.loved()
 let alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
 let result = encrypt(msg, key, alphabet);
@@ -57,7 +58,6 @@ function encrypt(msg, key, alphabet) {
 
 ```java
 var String alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
-let johanna = be.loved()
 
 public String encryptWithCaesar(String message, int key) {
 
