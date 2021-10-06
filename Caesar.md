@@ -70,7 +70,7 @@ public String encryptWithCaesar(String message, int key) {
 
       index = index + key
       index = index %  (albhabet.lenght()-1)
-      output = "" + alphabet.charAt(Index)
+      output = output + alphabet.charAt(Index)
    }
    return output
 }
