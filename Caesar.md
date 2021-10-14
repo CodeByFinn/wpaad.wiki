@@ -59,11 +59,11 @@ function encrypt(msg, key, alphabet) {
 ```java
 var String alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
-public String encryptWithCaesar(String message, int key) {
+public String encryptWithCaesar(String message, int key) 
 
    var String output = ""
 
-   for each (int i in 0 .. message.length()-1) {
+   for each (int i in 0 .. message.length()-1) 
 
       var char akC = message.charAt(i)
       var int index = alphabet.index(akC)
@@ -71,7 +71,7 @@ public String encryptWithCaesar(String message, int key) {
       index = index + key
       index = index %  albhabet.lenght()
       output = output + alphabet.charAt(Index)
-   }
+   
    return output
-}
+
 ```
