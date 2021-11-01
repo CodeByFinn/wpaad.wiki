@@ -61,15 +61,6 @@ function morse(message, direction) {
     "llkk" :"z"
   }
 
-  if (!verifyInput(message, direction)) {
-    let errorElem = document.getElementById("error-message");
-    errorElem.innerHTML = "<p>Bitte verwende im Klatext nur Zeichen des lateinischen Alphabets und Leerzeichen und im Morsetext nur die oben angegebenen Zeichen.</p>"
-    return "Fehler";
-  } else {
-    let errorElem = document.getElementById("error-message");
-    errorElem.innerHTML = "";
-  }
-
   let newMessage = algorithm(message, direction, direction ? firstAlphabet : secondAlphabet);
 
   return newMessage;
