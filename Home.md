@@ -7,3 +7,4 @@ We are [[Finn/CTO|https://github.com/FinnTheProgrammer]] and [[Jonathan/CEO |htt
 # Encryptions <br>
 * [[Caesar]]
 * Vigenere
+* [[Morse]]
