@@ -25,7 +25,6 @@ print(output)
 
 let msg = "HALLO, DAS IST EIN TEST";
 let key = 2;
-let johanna = be.loved()
 let alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
 let result = encrypt(msg, key, alphabet);
