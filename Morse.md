@@ -1,4 +1,4 @@
-## Morse
+## Javascript
 ```javascript
 
 function morse(message, direction) {
