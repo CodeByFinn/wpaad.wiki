@@ -1,4 +1,4 @@
-# Welcome to the kryptologie wiki!
+# Welcome to the wpaad wiki!
 
 This repository will be used in our quest to create a website about cryptography <br>
 # Our team <br>
